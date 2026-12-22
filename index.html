@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denn´s Car – YouTube, Twitch und IPTV im Auto</title>
+<meta name="description" content="Denn´s Car spielt YouTube, Twitch und deinen Xtream-IPTV-Zugang auf dem Handy und in Android Auto, auch im Hintergrund. Kostenlos, ohne Werbung und ohne Tracking.">
+<link rel="icon" href="logo.png" type="image/png">
+<style>
+  :root{--bg:#05060d;--glass:rgba(24,26,43,.7);--line:rgba(255,255,255,.12);--text:#f5f6fd;--muted:#a3a7cb;--cyan:#22d3ee;--violet:#8b5cf6;--pink:#ec4899}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:radial-gradient(ellipse at 0% 100%,#0b2e36 0,transparent 55%),radial-gradient(ellipse at 100% 0%,#261b4b 0,transparent 55%),var(--bg);background-attachment:fixed;color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--cyan)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;gap:12px;padding:20px 0}
+  header img{width:56px;height:56px;border-radius:12px}
+  .brand{font-weight:900;letter-spacing:.09em;text-transform:uppercase}
+  .brand span{font-weight:300;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;margin-left:.3em}
+  nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--text)}
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:56px 0 40px}
+  .hero img{width:min(100%,380px);justify-self:center;border-radius:28px;filter:drop-shadow(0 0 28px rgba(139,92,246,.4))}
+  h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 16px}
+  .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:18px;margin:0 0 24px}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--cyan);margin-bottom:18px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,#0e9db5,#7c4deb,#d6337f)}
+  .btn.ghost{background:var(--glass);border:1px solid var(--line)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  section{padding:40px 0}
+  h2{font-size:28px;margin:0 0 8px;display:flex;align-items:center;gap:12px}
+  .sub{color:var(--muted);margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:18px;display:flex;align-items:center;gap:10px}
+  .card h3 .ic{width:30px;height:30px}
+  h2 .ic{width:36px;height:36px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .best{background:var(--glass);border:1px solid var(--violet);border-radius:20px;padding:22px;margin-bottom:22px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;box-shadow:0 0 40px rgba(139,92,246,.2)}
+  .best small{color:var(--muted)}
+  ol{padding-left:20px;color:var(--muted)} ol li{margin:6px 0} ol b{color:var(--text)}
+  code{background:rgba(255,255,255,.08);border-radius:6px;padding:1px 6px;font-size:14px}
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  .shots{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:20px}
+  .shots figure{margin:0}
+  .shots figure.phone{flex:0 1 280px}
+  .shots figure.car{flex:1 1 420px;max-width:640px}
+  .shots a{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;line-height:0}
+  .shots a:hover{border-color:var(--cyan)}
+  .shots img{width:100%;height:auto}
+  .shots figcaption{color:var(--muted);font-size:14px;margin-top:8px;text-align:center}
+  @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding-top:24px}.hero img{order:-1;width:240px}.btns{justify-content:center}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="">
+    <div class="brand">Denn´s<span>Car</span></div>
+    <nav><a href="#bilder">Bilder</a><a href="#funktionen">Funktionen</a><a href="#download">Download</a><a href="#auto">Android Auto</a><a href="https://cooper81.github.io/">Alle Apps</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="pill">YOUTUBE · TWITCH · IPTV · ANDROID AUTO</div>
+      <h1>Deine Streams im Auto und auf dem Handy, <span class="grad">auch im Hintergrund</span>.</h1>
+      <p class="lead">Denn´s Car spielt YouTube, Twitch und den Xtream-Zugang deines IPTV-Anbieters. Auf dem Handy und in Android Auto, mit Lenkradtasten und weiter bei ausgeschaltetem Bildschirm.</p>
+      <p class="lead"><strong>Keine Werbung der App. Kein Tracking.</strong> Wiedergabe über die offiziellen Player von YouTube und Twitch.</p>
+      <div class="btns">
+        <a class="btn" href="#download">Herunterladen</a>
+        <a class="btn ghost" href="#funktionen">Funktionen</a>
+      </div>
+    </div>
+    <img src="logo.png" alt="Logo von Denn´s Car">
+  </div>
+
+  <section id="bilder">
+    <h2><img class="ic" src="icons/bilder.png" alt="">So sieht es aus</h2>
+    <p class="sub">Die Startseite auf dem Handy und im Android-Auto-Display.</p>
+    <div class="shots">
+      <figure class="phone"><a href="screenshots/handy-start.jpg"><img src="screenshots/handy-start.jpg" alt="Startseite auf dem Handy mit Kacheln für YouTube, Twitch, Live-TV, Filme und Serien" loading="lazy"></a><figcaption>Startseite am Handy</figcaption></figure>
+      <figure class="car"><a href="screenshots/auto-start.jpg"><img src="screenshots/auto-start.jpg" alt="Kachel-Startseite im Android-Auto-Display" loading="lazy"></a><figcaption>Dieselbe Startseite in Android Auto</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="funktionen">
+    <h2><img class="ic" src="icons/funktionen.png" alt="">Funktionen</h2>
+    <p class="sub">Alles, was man unterwegs braucht, ohne Ballast.</p>
+    <div class="grid">
+      <div class="card"><h3><img class="ic" src="icons/ueberall.png" alt="">Android Auto</h3><p>Kachel-Startseite im Stil der anderen Apps, Auswahl per Touch, Suche mit Tastatur oder Sprache und der Stream als Bild auf dem Auto-Display.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/leicht.png" alt="">Läuft im Hintergrund</h3><p>Die Wiedergabe läuft bei ausgeschaltetem Bildschirm und mit Android Auto weiter. Steuerung über Benachrichtigung, Sperrbildschirm und Lenkradtasten.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/live.png" alt="">YouTube und Twitch</h3><p>Die echten Seiten von YouTube und Twitch. Ein Tipp auf ein Video oder einen Kanal startet es im Hintergrund-Player. Twitch-Anmeldung bleibt erhalten.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/filme.png" alt="">IPTV mit Xtream</h3><p>Live-TV, Filme und Serien aus deinem Xtream-Zugang: Kategorien, Sender, Suche, Staffeln und Folgen.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/favoriten.png" alt="">Favoriten und Verlauf</h3><p>Merke dir Kanäle, Videos und Sender und finde zuletzt Gespieltes wieder.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/dpad.png" alt="">Wie am Handy bedient</h3><p>Im Auto tippst du auf die Seiten und scrollst über die Pan-Taste. Zurück und Home bringen dich immer zur Startseite.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/profile.png" alt="">Zugang sicher gespeichert</h3><p>Dein Xtream-Zugang liegt verschlüsselt auf dem Gerät. Passwörter für Twitch speichert die App nicht, nur die Sitzung.</p></div>
+      <div class="card"><h3><img class="ic" src="icons/sperre.png" alt="">Video nur im Stand (optional)</h3><p>Auf Wunsch zeigt das Auto-Display das Bild nur bei Stillstand und sonst nur Ton. Standardmäßig ist es aus.</p></div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2><img class="ic" src="icons/download.png" alt="">Download</h2>
+    <p class="sub" id="ver">Aktuelle Version von GitHub.</p>
+    <div class="best">
+      <small>Für Android 10 und neuer</small>
+      <a class="btn" id="apk" href="https://github.com/Cooper81/Denn-s-Car/releases/latest">Denn´s Car als APK herunterladen</a>
+      <small>Die App kommt nicht aus dem Play Store, du installierst die APK selbst.</small>
+    </div>
+    <ol>
+      <li><b>APK laden</b> und auf dem Handy öffnen. Android fragt, ob „Apps aus dieser Quelle“ installiert werden dürfen – erlauben.</li>
+      <li><b>Updates:</b> Lade eine neuere APK und installiere sie einfach drüber. Deine Daten bleiben erhalten.</li>
+      <li>Beim ersten Start führt dich die App durch Benachrichtigungen, die Akku-Ausnahme und optional den Standort.</li>
+    </ol>
+  </section>
+
+  <section id="auto">
+    <h2><img class="ic" src="icons/ueberall.png" alt="">Android Auto einrichten</h2>
+    <p class="sub">Weil die App nicht aus dem Play Store kommt, braucht Android Auto einmal den Entwicklermodus.</p>
+    <ol>
+      <li>Öffne die <b>Android-Auto-Einstellungen</b> auf dem Handy, scrolle nach unten und tippe <b>zehnmal auf „Version“</b>. Bestätige den Entwicklermodus.</li>
+      <li>Oben rechts <b>⋮ → Entwicklereinstellungen</b> und <b>„Unbekannte Quellen“</b> einschalten.</li>
+      <li>Handy mit dem Auto verbinden. <b>Denn´s Car</b> erscheint in der App-Liste des Autos.</li>
+    </ol>
+  </section>
+
+  <section id="hinweis">
+    <h2><img class="ic" src="icons/hinweis.png" alt="">Gut zu wissen</h2>
+    <p class="sub">Nur für den privaten Gebrauch. Denn´s Car enthält keine Sender, Filme oder Zugänge, für IPTV brauchst du einen eigenen Xtream-Zugang, zu dessen Nutzung du berechtigt bist. YouTube und Twitch sind Marken ihrer jeweiligen Inhaber. Die Wiedergabe läuft über deren offizielle Embed-Player, Werbung dieser Player bleibt bestehen. Manche YouTube-Videos lassen sich nicht einbetten. Video im Auto ist für Android Auto nicht vorgesehen: Nutze es nur im Stand oder für Mitfahrer. Der Fahrer soll auf die Straße achten.</p>
+  </section>
+
+  <footer>
+    © 2026 Cooper81 · <a href="https://cooper81.github.io/">Alle Apps</a> · <a href="https://github.com/Cooper81/Denn-s-Car/issues">Fehler melden</a>
+  </footer>
+</div>
+<script>
+  // Holt die neueste APK aus dem GitHub-Release.
+  fetch('https://api.github.com/repos/Cooper81/Denn-s-Car/releases/latest')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rel) {
+      if (!rel) return;
+      document.getElementById('ver').textContent = 'Aktuelle Version: ' + rel.tag_name;
+      var apk = (rel.assets || []).find(function (a) { return a.name.endsWith('.apk'); });
+      if (apk) document.getElementById('apk').href = apk.browser_download_url;
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>
