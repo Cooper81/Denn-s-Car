@@ -60,7 +60,7 @@
   <header>
     <img src="logo.png" alt="">
     <div class="brand">Denn´s<span>Car</span></div>
-    <nav><a href="#bilder">Bilder</a><a href="#funktionen">Funktionen</a><a href="#download">Download</a><a href="#auto">Android Auto</a><a href="https://cooper81.github.io/">Alle Apps</a></nav>
+    <nav><a href="#bilder">Bilder</a><a href="#funktionen">Funktionen</a><a href="#download">Zugang</a><a href="#auto">Android Auto</a><a href="https://cooper81.github.io/">Alle Apps</a></nav>
   </header>
 
   <div class="hero">
@@ -70,7 +70,7 @@
       <p class="lead">Denn´s Car spielt YouTube, Twitch und den Xtream-Zugang deines IPTV-Anbieters. Auf dem Handy und in Android Auto, mit Lenkradtasten und weiter bei ausgeschaltetem Bildschirm.</p>
       <p class="lead"><strong>Keine Werbung der App. Kein Tracking.</strong> Wiedergabe über die offiziellen Player von YouTube und Twitch.</p>
       <div class="btns">
-        <a class="btn" href="#download">Herunterladen</a>
+        <a class="btn" href="#download">Zugang anfragen</a>
         <a class="btn ghost" href="#funktionen">Funktionen</a>
       </div>
     </div>
@@ -102,23 +102,24 @@
   </section>
 
   <section id="download">
-    <h2><img class="ic" src="icons/download.png" alt="">Download</h2>
-    <p class="sub" id="ver">Aktuelle Version von GitHub.</p>
+    <h2><img class="ic" src="icons/download.png" alt="">Zugang nur auf Anfrage</h2>
+    <p class="sub">Denn´s Car gibt es nicht zum freien Download. Wer die App haben möchte, bekommt sie über den Play Store.</p>
     <div class="best">
       <small>Für Android 10 und neuer</small>
-      <a class="btn" id="apk" href="https://github.com/Cooper81/Denn-s-Car/releases/latest">Denn´s Car als APK herunterladen</a>
-      <small>Die App kommt nicht aus dem Play Store, du installierst die APK selbst.</small>
+      <a class="btn" href="mailto:cooper8166@googlemail.com?subject=Denn%C2%B4s%20Car%20anfragen&body=Hallo%2C%20ich%20m%C3%B6chte%20Denn%C2%B4s%20Car%20testen.%20Meine%20Google-Mail-Adresse%20f%C3%BCr%20den%20Play%20Store%3A%20">Per E-Mail anfragen</a>
+      <small>An cooper8166@googlemail.com, mit deiner Google-Mail-Adresse.</small>
     </div>
     <ol>
-      <li><b>APK laden</b> und auf dem Handy öffnen. Android fragt, ob „Apps aus dieser Quelle“ installiert werden dürfen – erlauben.</li>
-      <li><b>Updates:</b> Lade eine neuere APK und installiere sie einfach drüber. Deine Daten bleiben erhalten.</li>
+      <li><b>Schick mir deine Google-Mail-Adresse</b>, die, mit der du im Play Store angemeldet bist, an <a href="mailto:cooper8166@googlemail.com?subject=Denn%C2%B4s%20Car%20anfragen&body=Hallo%2C%20ich%20m%C3%B6chte%20Denn%C2%B4s%20Car%20testen.%20Meine%20Google-Mail-Adresse%20f%C3%BCr%20den%20Play%20Store%3A%20">cooper8166@googlemail.com</a>.</li>
+      <li>Ich nehme dich dafür im Play Store frei und schicke dir den Link zurück.</li>
+      <li><b>Installieren und aktualisieren</b> läuft danach über den Play Store, Updates kommen automatisch.</li>
       <li>Beim ersten Start führt dich die App durch Benachrichtigungen, die Akku-Ausnahme und optional den Standort.</li>
     </ol>
   </section>
 
   <section id="auto">
-    <h2><img class="ic" src="icons/ueberall.png" alt="">Android Auto einrichten</h2>
-    <p class="sub">Weil die App nicht aus dem Play Store kommt, braucht Android Auto einmal den Entwicklermodus.</p>
+    <h2><img class="ic" src="icons/ueberall.png" alt="">Android Auto</h2>
+    <p class="sub">Nach der Installation verbindest du das Handy mit dem Auto, dann erscheint Denn´s Car in der App-Liste. Falls nicht, hilft einmal der Entwicklermodus von Android Auto:</p>
     <ol>
       <li>Öffne die <b>Android-Auto-Einstellungen</b> auf dem Handy, scrolle nach unten und tippe <b>zehnmal auf „Version“</b>. Bestätige den Entwicklermodus.</li>
       <li>Oben rechts <b>⋮ → Entwicklereinstellungen</b> und <b>„Unbekannte Quellen“</b> einschalten.</li>
@@ -135,17 +136,5 @@
     © 2026 Cooper81 · <a href="https://cooper81.github.io/">Alle Apps</a> · <a href="https://github.com/Cooper81/Denn-s-Car/issues">Fehler melden</a>
   </footer>
 </div>
-<script>
-  // Holt die neueste APK aus dem GitHub-Release.
-  fetch('https://api.github.com/repos/Cooper81/Denn-s-Car/releases/latest')
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (rel) {
-      if (!rel) return;
-      document.getElementById('ver').textContent = 'Aktuelle Version: ' + rel.tag_name;
-      var apk = (rel.assets || []).find(function (a) { return a.name.endsWith('.apk'); });
-      if (apk) document.getElementById('apk').href = apk.browser_download_url;
-    })
-    .catch(function () {});
-</script>
 </body>
 </html>
